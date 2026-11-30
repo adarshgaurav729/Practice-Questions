@@ -97,7 +97,7 @@ int Diviso_num(int num){
 int prime_num(int num){
     int count=0;
     for(int i=1;i<=sqrt(num);i++){
-        //here i check how many numbers can divide the num 
+        //here i check how many numbers can divide the nu 
         if(num%i==0){
             count++;
             if(num/i!=i) count++;
