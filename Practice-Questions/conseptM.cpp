@@ -112,6 +112,7 @@ int main(){
     cout<<"Enter The Num:";
     cin>>num;
    prime_num(num);
+   Diviso_num(num);
 
     return 0;
 }
