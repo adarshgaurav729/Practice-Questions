@@ -27,10 +27,28 @@ int Count(int num){
     }
     return count;
 }
+//given number is palindrome or not
+void palindro_num(int num){
+    int copy_num=num;
+   int rev_num=0;
+    while(num!=0){
+     int  digit=num%10;
+      rev_num=(rev_num*10)+digit;
+      num=num/10;
+    }
+    if(rev_num==copy_num){
+        cout<<"THE GIVEN NUM IS PALINDROME:"<<endl;;
+    }
+    else cout<<"It is not a palindrome num"<<endl;;
+}
 
 int main(){
-    int num=8734;
+    int num;
+    cout<<"Enter The Num:";
+    cin>>num;
+    palindro_num(num);
     cout<<"THE TOTAL INT DIGIT IS:"<<Count(num)<<endl;
     cout<<"THE REVERSE NUM:"<<reverseNum(num);
+
     return 0;
 }
