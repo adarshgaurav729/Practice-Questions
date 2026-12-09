@@ -1,23 +1,24 @@
 #include<bits/stdc++.h>
 using namespace std;
-//Basic Question on recurion
- int tim=1; 
-int Print_name(){
+//syntax of Recurion
+  
+int Print_name(int i, int num){
    
 
-    if(tim==5){
+    if(i>num){
         
         return 0 ;
     } 
- printf("hello adarsh");
- tim++;
- Print_name();
+    cout<<i<<endl;
+      
+ Print_name(i+1,num);
  
 }
-
 int main(){
-
- Print_name();
+  int num;
+  cin>>num;
+  
+ Print_name(1,num);
 
     return 0;
 }
