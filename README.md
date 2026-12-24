@@ -22,4 +22,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0509-fibonacci-number) |
+## String
+|  |
+| ------- |
+| [0551-student-attendance-record-i](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0551-student-attendance-record-i) |
 <!---LeetCode Topics End-->
