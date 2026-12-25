@@ -26,4 +26,16 @@
 |  |
 | ------- |
 | [0551-student-attendance-record-i](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0551-student-attendance-record-i) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
