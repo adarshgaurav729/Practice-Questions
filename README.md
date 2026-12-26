@@ -31,16 +31,19 @@
 | ------- |
 | [0169-majority-element](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
+| [3842-toggle-light-bulbs](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
+| [3842-toggle-light-bulbs](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
+| [3842-toggle-light-bulbs](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -53,4 +56,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
