@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0509-fibonacci-number) |
+| [3894-traffic-signal-color](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0551-student-attendance-record-i](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0551-student-attendance-record-i) |
+| [3894-traffic-signal-color](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -65,4 +67,5 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
