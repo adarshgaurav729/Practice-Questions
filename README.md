@@ -31,6 +31,7 @@
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0229-majority-element-ii) |
@@ -45,6 +46,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0229-majority-element-ii) |
@@ -68,4 +70,16 @@
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/adarshgaurav729/Practice-Questions/tree/master/3894-traffic-signal-color) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adarshgaurav729/Practice-Questions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
